@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Generador de Códigos QR</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📱 Generador de Códigos QR</h1>
+
+    <p>Escribe texto o una URL y genera tu código QR. Puedes guardarlo y listar los QR generados.</p>
+
+    <div class="form-section">
+      <label for="text">Texto o URL:</label>
+      <input type="text" id="text" placeholder="Ej: https://ejemplo.com">
+
+      <label for="size">Tamaño:</label>
+      <select id="size">
+        <option value="150x150">150x150</option>
+        <option value="200x200">200x200</option>
+        <option value="300x300" selected>300x300</option>
+      </select>
+
+      <button id="generate">Generar QR</button>
+    </div>
+
+    <section class="preview-section">
+      <h2>Vista previa</h2>
+      <div id="qr-container" class="qr-preview">
+        <p>Genera un QR para verlo aquí 👇</p>
+      </div>
+      <input type="text" id="qr-url" readonly>
+      <button id="save">Guardar QR</button>
+    </section>
+
+    <section class="list-section">
+      <h2>QRs Generados</h2>
+      <button id="refresh">Refrescar lista</button>
+      <ul id="qr-list"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
